@@ -17,12 +17,12 @@
       "video_duration": 10,
       "status": "active",
       "created_at": "2026-04-28T08:50:23.415Z",
-      "last_run_at": "2026-12-18T13:38:24.432Z",
-      "next_run_at": "2026-12-18T19:38:24.432Z",
+      "last_run_at": "2026-12-18T22:37:55.186Z",
+      "next_run_at": "2026-12-19T04:37:55.186Z",
       "last_result": {
         "success": false,
         "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-        "failed_at": "2026-12-18T13:38:24.432Z",
+        "failed_at": "2026-12-18T22:37:55.186Z",
         "retry_in": "6h"
       },
       "has_product_photo": true
